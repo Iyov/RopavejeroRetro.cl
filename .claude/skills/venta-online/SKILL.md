@@ -27,7 +27,7 @@ Publicar en Instagram es público y llega a Threads y Facebook. Los textos y las
 ## Paso 1: anuncio (días antes)
 
 1. Preguntar la fecha y la hora, qué se vende (ej. "juegos de DS, PS2, PS3 y más") y cuándo publicar.
-2. En cada diseño de Canva cambiar la fecha. En el diseño 1 va `Viernes 20/Nov/2026`; en el 2, la forma corta `20 NOV`, porque `20 NOVIEMBRE` choca con los separadores; en el 3, `20 NOVIEMBRE`. Mostrarle los cambios a Francisco.
+2. En cada diseño de Canva cambiar la fecha. En el diseño 1 va `Viernes 20/Nov/2026`; en el 2, la forma corta `20 NOV`, porque `20 NOVIEMBRE` choca con los separadores; en el 3, `20 NOVIEMBRE`. Los diseños 2 y 3 dicen además qué se vende: en el 2 va en dos líneas (`VENTA DE JUEGOS DE` / `NES, SNES, PS1, XBOX Y +`) y en el 3 en una sola (`VENTA DE JUEGOS NES, SNES, PS1, XBOX Y +`). Caben unas 4 plataformas: si no cabe, el texto pasa a otra línea y tapa el logo. Mostrarle los cambios a Francisco.
 3. Descargar los 3 en PNG (Compartir → Descargar). Los diseños 2 y 3 proponen MP4: cambiar a PNG. Copiarlos a `.cache/flayers/`.
 4. Armar el texto con la plantilla de [referencia.md](referencia.md), mostrárselo a Francisco y publicar el carrusel con el flujo de publicación (paso 4). El texto lleva `#RopavejeroRetroWeb` para que salga en la web.
 5. Ponerle me gusta al anuncio (ver paso 4).
