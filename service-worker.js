@@ -1,6 +1,6 @@
 // ========== SERVICE WORKER - ROPAVEJERO RETRO ==========
 // Versión del caché - Incrementar cuando actualices recursos
-const CACHE_VERSION = 'ropavejero-v2026-12-02_1';
+const CACHE_VERSION = 'ropavejero-v2026-12-03_1';
 const CACHE_NAME = `${CACHE_VERSION}-static`;
 const DATA_CACHE_NAME = `${CACHE_VERSION}-data`;
 
@@ -42,6 +42,10 @@ const STATIC_RESOURCES = [
 
 // Recursos de Instagram (imágenes de posts WebP responsive y fallbacks)
 const INSTAGRAM_IMAGES = [
+    '/img/IG_18107272343641382.jpeg',
+    '/img/IG_18107272343641382-400.webp',
+    '/img/IG_18107272343641382-800.webp',
+    '/img/IG_18107272343641382-1200.webp',
     '/img/IG_18116236226617209.jpeg',
     '/img/IG_18116236226617209-400.webp',
     '/img/IG_18116236226617209-800.webp',
