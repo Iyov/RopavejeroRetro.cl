@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-04 11:53:24
+// Última actualización: 2026-12-04 20:00:17
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -60,7 +60,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgAk-esleds/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
-        "likes": 18
+        "likes": 19
     },
     {
         "id": "ig_auto_18223535155351467",
