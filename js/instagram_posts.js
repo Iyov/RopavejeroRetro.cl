@@ -1,7 +1,267 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-04 20:00:17
+// Última actualización: 2026-12-05 04:58:59
 
 const INSTAGRAM_POSTS_DATA = [
+    {
+        "id": "ig_auto_18132860143891845",
+        "image": "img/IG_18132860143891845.jpeg",
+        "title": "Actividades Próximo Fin de Semana de Diciembre 2026:",
+        "description": "\nSáb 05/Dic: Grayskull Fest\n📍 Liceo Aplicación\n📌 Av. Cumming 21, Stgo\n➡ Puesto Nº15\n\nDom 06/Dic: Feria Friki Cerrillos\n📍 Parque Bicentenario de Cerrillos\n📌 Av. Pedro Aguirre Cerda 6100, Cerrillos\n🚇 Metro Cerrillos, L6\n➡ Stand Nº33\n\n🕒 De 12:00 a 19:00 hrs\n🎟 Entrada liberada\n🎮 Llevaremos nuestros juegos\n¡Nos vemos!\n\n#GrayskullFest #FeriaFriki",
+        "link": "https://www.instagram.com/p/DgjcHTOFQRo/",
+        "media_type": "IMAGE",
+        "date": "2026-12-05",
+        "likes": 2
+    },
+    {
+        "id": "ig_auto_18077481197786892",
+        "image": "img/IG_18077481197786892.jpeg",
+        "title": "[✅] 4567 Halo 2 Multiplayer Map Pack (CIB) [Xbox] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjPBCTGAEQ/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18184098325435285",
+        "image": "img/IG_18184098325435285.jpeg",
+        "title": "[✅] 4566 Sonic Mega Collection Plus (CIB) [Xbox] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjOfQ1GG3C/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 17
+    },
+    {
+        "id": "ig_auto_17978812170189105",
+        "image": "img/IG_17978812170189105.jpeg",
+        "title": "[❌] 4565 Soul Calibur II (CIB) [Xbox] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjKsoEGE7G/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 13
+    },
+    {
+        "id": "ig_auto_18102614483660296",
+        "image": "img/IG_18102614483660296.jpeg",
+        "title": "[✅] 4564 The Elder Scrolls III: Morrowind (PH-MM) [Xbox] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nPH: Platinum Hits\nMM: Sin Manual",
+        "link": "https://www.instagram.com/p/DgjKP_HGMSK/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18223560679357177",
+        "image": "img/IG_18223560679357177.jpeg",
+        "title": "[✅] 4563 The Elder Scrolls III: Morrowind (CIB-GotY) [Xbox] $35K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nGotY: Game of the Year",
+        "link": "https://www.instagram.com/p/DgjKHF5mCKI/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18071477939789349",
+        "image": "img/IG_18071477939789349.jpeg",
+        "title": "[✅] 4562 Darkwatch (BL-CIB) [Xbox] $35K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjFw1jmAKE/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 19
+    },
+    {
+        "id": "ig_auto_18113953802222289",
+        "image": "img/IG_18113953802222289.jpeg",
+        "title": "[✅] 4561 Ghost Squad (Sealed) [Wii] $10K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
+        "link": "https://www.instagram.com/p/DgjFn54GOfH/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 9
+    },
+    {
+        "id": "ig_auto_18113514203207755",
+        "image": "img/IG_18113514203207755.jpeg",
+        "title": "[✅] 4560 Driver 2 (GH-MM-2D) [PS1] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nMM: Sin Manual\n2D: Dos Discos",
+        "link": "https://www.instagram.com/p/DgjECrOmApD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18162660799502183",
+        "image": "img/IG_18162660799502183.jpeg",
+        "title": "[✅] 4559 PS1 Demo [CTR, FFVIII, Tony 1, etc] (BL-Carton) [PS1] $15K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label",
+        "link": "https://www.instagram.com/p/DgjD46vGEyi/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18110905417970896",
+        "image": "img/IG_18110905417970896.jpeg",
+        "title": "[✅] 4558 Memory Card Performance (BL-CIB) [PS1] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjDwk8GN9P/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_17994821726864699",
+        "image": "img/IG_17994821726864699.jpeg",
+        "title": "[✅] 4557 2 Xtreme (GH-CIB) [PS1] $15K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjDn31mE9y/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 9
+    },
+    {
+        "id": "ig_auto_17942244420122611",
+        "image": "img/IG_17942244420122611.jpeg",
+        "title": "[✅] 4556 Spice World (BL-CIB) [PS1] $18K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjCfyzmHPP/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 9
+    },
+    {
+        "id": "ig_auto_18015019913775964",
+        "image": "img/IG_18015019913775964.jpeg",
+        "title": "[✅] 4555 Disney 102 Dalmatians (BL-CIB) [PS1] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjCN6AmIH9/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 14
+    },
+    {
+        "id": "ig_auto_18406823860160413",
+        "image": "img/IG_18406823860160413.jpeg",
+        "title": "[❌] 4554 Star Wars Ep 1 Phantom Menace (BL-CIB) [PS1] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjCEWWGFeC/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 13
+    },
+    {
+        "id": "ig_auto_18132175168641218",
+        "image": "img/IG_18132175168641218.jpeg",
+        "title": "[✅] 4553 Namco Museum vol 1 (GH-CIB) [PS1] $18K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjB63KmJvM/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 10
+    },
+    {
+        "id": "ig_auto_17920607154470343",
+        "image": "img/IG_17920607154470343.jpeg",
+        "title": "[✅] 4552 San Francisco Rush (BL-CIB) [PS1] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjA39CmFZ7/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 10
+    },
+    {
+        "id": "ig_auto_18139906343306896",
+        "image": "img/IG_18139906343306896.jpeg",
+        "title": "[✅] 4551 Croc (BL-CIB) [PS1] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjAu5smBw0/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 12
+    },
+    {
+        "id": "ig_auto_18122201902974398",
+        "image": "img/IG_18122201902974398.jpeg",
+        "title": "[✅] 4550 Spyro The Dragon (GH-CIB) [PS1] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjAmjIGPB8/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 11
+    },
+    {
+        "id": "ig_auto_17951917152069207",
+        "image": "img/IG_17951917152069207.jpeg",
+        "title": "[❌] 4549 Rayman (GH-CIB) [PS1] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/DgjAeBvGKBD/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 17
+    },
+    {
+        "id": "ig_auto_18122645240322001",
+        "image": "img/IG_18122645240322001.jpeg",
+        "title": "[✅] 4547 Super Mario World [SNES] $25K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
+        "link": "https://www.instagram.com/p/Dgi_IXPGP26/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 13
+    },
+    {
+        "id": "ig_auto_18113209886262562",
+        "image": "img/IG_18113209886262562.jpeg",
+        "title": "[✅] 4546 Road Runner's Death Valley Rally [SNES] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
+        "link": "https://www.instagram.com/p/Dgi_AEtmJ9y/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 10
+    },
+    {
+        "id": "ig_auto_18073351973510089",
+        "image": "img/IG_18073351973510089.jpeg",
+        "title": "[✅] 4545 Duck Hunt (5 screw) [NES] $20K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
+        "link": "https://www.instagram.com/p/Dgi-2kfmE4o/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 11
+    },
+    {
+        "id": "ig_auto_18121510637104496",
+        "image": "img/IG_18121510637104496.jpeg",
+        "title": "[❌] 4543 Mario 3 (CIB) [NES] $140K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 43
+    },
+    {
+        "id": "ig_auto_18428827390154821",
+        "image": "img/IG_18428827390154821.jpeg",
+        "title": "[❌] 4544 Mario 2 (CIB) [NES] $140K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/Dgi9CI4GKw3/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 22
+    },
+    {
+        "id": "ig_auto_18360279292175003",
+        "image": "img/IG_18360279292175003.jpeg",
+        "title": "[✅] 4542 TMNT (CIB) [NES] $120K",
+        "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
+        "link": "https://www.instagram.com/p/Dgi810UmGvL/",
+        "media_type": "CAROUSEL_ALBUM",
+        "date": "2026-12-05",
+        "likes": 23
+    },
     {
         "id": "ig_auto_18107272343641382",
         "image": "img/IG_18107272343641382.jpeg",
@@ -10,7 +270,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgd2MoSmBeF/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-03",
-        "likes": 10
+        "likes": 14
     },
     {
         "id": "ig_auto_18116236226617209",
@@ -70,12 +330,12 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgAk2UPlbIb/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
-        "likes": 26
+        "likes": 25
     },
     {
         "id": "ig_auto_18157402483535426",
         "image": "img/IG_18157402483535426.jpeg",
-        "title": "[✅] 4532 Red Dead Redemption (GH-CIB-C/M-GotY) [PS3] $15K",
+        "title": "[❌] 4532 Red Dead Redemption (GH-CIB-C/M-GotY) [PS3] $15K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual\nC/M: Con Mapa\nGotY: Game of the Year",
         "link": "https://www.instagram.com/p/DgAkuARFcC-/",
         "media_type": "CAROUSEL_ALBUM",
@@ -1650,7 +1910,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DVtW5nLAVHd/",
         "media_type": "IMAGE",
         "date": "2026-03-10",
-        "likes": 38
+        "likes": 39
     },
     {
         "id": "ig_auto_17920957479266936",
@@ -1790,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5830
+        "likes": 5829
     },
     {
         "id": "ig_auto_18320707375210014",
