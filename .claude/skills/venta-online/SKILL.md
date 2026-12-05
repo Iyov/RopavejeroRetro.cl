@@ -48,7 +48,7 @@ Solo si Francisco lo pide: hay fotos de productos que no tienen ID.
 3. Armar `plan.json` con el orden de publicación (por ID; el post de grupo va en el lugar de su primer ID) y correr `scripts/preparar_posts.py`. Deja cada post en `.cache/venta/<carpeta>/`, con las fotos en 3:4 y `caption.txt`, más `resumen.txt` y `contacto.jpg`.
 4. **Mostrarle `contacto.jpg` y `resumen.txt` a Francisco** antes de la hora de la venta.
 
-**Por qué 3:4:** las fotos del celular son 9:20 (1836×4080), e Instagram muestra como máximo 3:4 y recorta lo demás. El script detecta el producto, recorta en 3:4 con el producto completo y centrado, y si no cabe rellena los costados con el mismo fondo difuminado.
+**Por qué 3:4:** las fotos del celular son 9:20 (1836×4080), e Instagram muestra como máximo 3:4 y recorta lo demás. Si la foto ya viene en 3:4 (desde la venta del 04/12 Francisco las saca así, centradas en la caja de luz, 3468×4624), el script la usa tal cual, solo achicada, sin recortar ni retocar. El script detecta el producto, recorta en 3:4 con el producto completo y centrado, y si no cabe rellena los costados con el mismo fondo difuminado.
 
 ## Paso 4: publicar (a la hora acordada)
 

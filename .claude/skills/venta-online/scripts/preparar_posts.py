@@ -70,6 +70,9 @@ def bbox(imagen):
 
 def a_tres_cuartos(imagen):
     W, H = imagen.size
+    if abs(W / H - 3 / 4) < 0.02:
+        # Ya viene en 3:4 (las fotos que Francisco saca en la caja de luz): no se recorta.
+        return imagen.resize((1080, 1440), Image.LANCZOS)
     CW, CH = int(max(W, H * 3 / 4)), int(max(H, W * 4 / 3))
     lienzo = imagen.resize((CW, CH)).filter(ImageFilter.GaussianBlur(60))
     ox, oy = (CW - W) // 2, (CH - H) // 2
