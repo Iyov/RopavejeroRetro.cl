@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-05 04:58:59
+// Última actualización: 2026-12-05 19:38:46
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -10,17 +10,17 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjcHTOFQRo/",
         "media_type": "IMAGE",
         "date": "2026-12-05",
-        "likes": 2
+        "likes": 9
     },
     {
         "id": "ig_auto_18077481197786892",
         "image": "img/IG_18077481197786892.jpeg",
-        "title": "[✅] 4567 Halo 2 Multiplayer Map Pack (CIB) [Xbox] $20K",
+        "title": "[❌️] 4567 Halo 2 Multiplayer Map Pack (CIB) [Xbox] $20K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgjPBCTGAEQ/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 23
     },
     {
         "id": "ig_auto_18184098325435285",
@@ -30,7 +30,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjOfQ1GG3C/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 17
+        "likes": 23
     },
     {
         "id": "ig_auto_17978812170189105",
@@ -40,7 +40,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjKsoEGE7G/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 13
+        "likes": 18
     },
     {
         "id": "ig_auto_18102614483660296",
@@ -50,7 +50,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjKP_HGMSK/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 13
     },
     {
         "id": "ig_auto_18223560679357177",
@@ -60,7 +60,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjKHF5mCKI/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 14
     },
     {
         "id": "ig_auto_18071477939789349",
@@ -70,7 +70,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjFw1jmAKE/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 19
+        "likes": 20
     },
     {
         "id": "ig_auto_18113953802222289",
@@ -80,7 +80,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjFn54GOfH/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 9
+        "likes": 10
     },
     {
         "id": "ig_auto_18113514203207755",
@@ -90,7 +90,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjECrOmApD/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 14
     },
     {
         "id": "ig_auto_18162660799502183",
@@ -100,7 +100,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjD46vGEyi/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 17
     },
     {
         "id": "ig_auto_18110905417970896",
@@ -110,7 +110,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjDwk8GN9P/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 15
     },
     {
         "id": "ig_auto_17994821726864699",
@@ -120,7 +120,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjDn31mE9y/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 9
+        "likes": 10
     },
     {
         "id": "ig_auto_17942244420122611",
@@ -130,7 +130,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjCfyzmHPP/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 9
+        "likes": 10
     },
     {
         "id": "ig_auto_18015019913775964",
@@ -140,7 +140,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjCN6AmIH9/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 14
+        "likes": 19
     },
     {
         "id": "ig_auto_18406823860160413",
@@ -150,7 +150,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjCEWWGFeC/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 13
+        "likes": 15
     },
     {
         "id": "ig_auto_18132175168641218",
@@ -160,7 +160,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjB63KmJvM/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 10
+        "likes": 11
     },
     {
         "id": "ig_auto_17920607154470343",
@@ -170,7 +170,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjA39CmFZ7/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 10
+        "likes": 12
     },
     {
         "id": "ig_auto_18139906343306896",
@@ -180,7 +180,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjAu5smBw0/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 13
     },
     {
         "id": "ig_auto_18122201902974398",
@@ -190,7 +190,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjAmjIGPB8/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 11
+        "likes": 13
     },
     {
         "id": "ig_auto_17951917152069207",
@@ -200,7 +200,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjAeBvGKBD/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 17
+        "likes": 20
     },
     {
         "id": "ig_auto_18122645240322001",
@@ -210,7 +210,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_IXPGP26/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 13
+        "likes": 19
     },
     {
         "id": "ig_auto_18113209886262562",
@@ -220,7 +220,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_AEtmJ9y/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 10
+        "likes": 11
     },
     {
         "id": "ig_auto_18073351973510089",
@@ -230,7 +230,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-2kfmE4o/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 11
+        "likes": 12
     },
     {
         "id": "ig_auto_18121510637104496",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 43
+        "likes": 72
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -250,7 +250,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi9CI4GKw3/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 22
+        "likes": 31
     },
     {
         "id": "ig_auto_18360279292175003",
@@ -260,7 +260,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi810UmGvL/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 23
+        "likes": 31
     },
     {
         "id": "ig_auto_18107272343641382",
@@ -390,7 +390,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgAkCanlXqN/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
-        "likes": 12
+        "likes": 13
     },
     {
         "id": "ig_auto_18112618847351081",
@@ -480,7 +480,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgAgKE8Fc3b/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
-        "likes": 14
+        "likes": 15
     },
     {
         "id": "ig_auto_18109888700304342",
@@ -2050,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5829
+        "likes": 5828
     },
     {
         "id": "ig_auto_18320707375210014",
