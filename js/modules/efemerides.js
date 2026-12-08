@@ -21,7 +21,7 @@ function loadEfemerides() {
     }
     
     // Cargar efemérides desde el archivo JSON de forma segura
-    fetch('js/efemerides.json?v=2026-12-07_2', {
+    fetch('js/efemerides.json?v=2026-12-08_1', {
         method: 'GET',
         headers: {
             'Accept': 'application/json',
