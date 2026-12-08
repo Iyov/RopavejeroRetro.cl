@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-07 04:57:03
+// Última actualización: 2026-12-08 00:55:15
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -30,7 +30,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjOfQ1GG3C/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 29
+        "likes": 30
     },
     {
         "id": "ig_auto_17978812170189105",
@@ -55,7 +55,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18223560679357177",
         "image": "img/IG_18223560679357177.jpeg",
-        "title": "[✅] 4563 The Elder Scrolls III: Morrowind (CIB-GotY) [Xbox] $35K",
+        "title": "[❌] 4563 The Elder Scrolls III: Morrowind (CIB-GotY) [Xbox] $35K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nGotY: Game of the Year",
         "link": "https://www.instagram.com/p/DgjKHF5mCKI/",
         "media_type": "CAROUSEL_ALBUM",
@@ -85,7 +85,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18113514203207755",
         "image": "img/IG_18113514203207755.jpeg",
-        "title": "[✅] 4560 Driver 2 (GH-MM-2D) [PS1] $20K",
+        "title": "[❌] 4560 Driver 2 (GH-MM-2D) [PS1] $20K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nMM: Sin Manual\n2D: Dos Discos",
         "link": "https://www.instagram.com/p/DgjECrOmApD/",
         "media_type": "CAROUSEL_ALBUM",
@@ -205,12 +205,12 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18122645240322001",
         "image": "img/IG_18122645240322001.jpeg",
-        "title": "[✅] 4547 Super Mario World [SNES] $25K",
+        "title": "[❌] 4547 Super Mario World [SNES] $25K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
         "link": "https://www.instagram.com/p/Dgi_IXPGP26/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 30
+        "likes": 32
     },
     {
         "id": "ig_auto_18113209886262562",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 135
+        "likes": 149
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -250,7 +250,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi9CI4GKw3/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 35
+        "likes": 36
     },
     {
         "id": "ig_auto_18360279292175003",
@@ -305,7 +305,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_17960410272267354",
         "image": "img/IG_17960410272267354.jpeg",
-        "title": "[✅] 4535 Call of Duty Black Ops (BL-CIB) [PS3] $8K",
+        "title": "[❌] 4535 Call of Duty Black Ops (BL-CIB) [PS3] $8K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAlGRBlQJS/",
         "media_type": "CAROUSEL_ALBUM",
@@ -345,7 +345,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18118469870603270",
         "image": "img/IG_18118469870603270.jpeg",
-        "title": "[✅] 4531 Caballeros del Zodiaco Batalla por el Santuario (BL-CIB) [PS3] $40K",
+        "title": "[❌] 4531 Caballeros del Zodiaco Batalla por el Santuario (BL-CIB) [PS3] $40K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAkf_DlVUh/",
         "media_type": "CAROUSEL_ALBUM",
@@ -355,7 +355,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_17911269297606220",
         "image": "img/IG_17911269297606220.jpeg",
-        "title": "[✅] 4530 Medal of Honor Frontline (GH-CIB) [PS2] $10K",
+        "title": "[❌] 4530 Medal of Honor Frontline (GH-CIB) [PS2] $10K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGH: Greatest Hits\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAkYDlFZ3d/",
         "media_type": "CAROUSEL_ALBUM",
@@ -425,7 +425,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18092348831260043",
         "image": "img/IG_18092348831260043.jpeg",
-        "title": "[✅] 4523 Star Wars Jedi Knight II: Jedi Outcast (MM) [Xbox] $18K",
+        "title": "[❌] 4523 Star Wars Jedi Knight II: Jedi Outcast (MM) [Xbox] $18K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nMM: Sin Manual",
         "link": "https://www.instagram.com/p/DgAjlicFeWO/",
         "media_type": "IMAGE",
@@ -465,7 +465,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18454960309123275",
         "image": "img/IG_18454960309123275.jpeg",
-        "title": "[✅] 4519 Battle Arena Toshinden (L) [PS1] $10K",
+        "title": "[❌] 4519 Battle Arena Toshinden (L) [PS1] $10K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nL: Loose: Suelto: Solo Juego",
         "link": "https://www.instagram.com/p/DgAgkaTFaJB/",
         "media_type": "IMAGE",
@@ -475,7 +475,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18647593627010305",
         "image": "img/IG_18647593627010305.jpeg",
-        "title": "[✅] 4516 Maniac Mansion (L) [NES] $35K",
+        "title": "[❌] 4516 Maniac Mansion (L) [NES] $35K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nL: Loose: Suelto: Solo Juego",
         "link": "https://www.instagram.com/p/DgAgKE8Fc3b/",
         "media_type": "CAROUSEL_ALBUM",
@@ -505,7 +505,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_17929834668441010",
         "image": "img/IG_17929834668441010.jpeg",
-        "title": "[✅] 4513 Tecmo Bowl (L) [NES] $8K",
+        "title": "[❌] 4513 Tecmo Bowl (L) [NES] $8K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nL: Loose: Suelto: Solo Juego",
         "link": "https://www.instagram.com/p/DgAfoWhFXQ0/",
         "media_type": "CAROUSEL_ALBUM",
@@ -530,7 +530,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgAfSs3Ffhp/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
-        "likes": 20
+        "likes": 21
     },
     {
         "id": "ig_auto_17900101914681787",
@@ -676,7 +676,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18093190739121120",
         "image": "img/IG_18093190739121120.jpeg",
         "title": "Nintendo DS [2] | 21/Ago/26",
-        "description": "\n[✅] 4480 Fab 5 Soccer (CIB) [DS] $8K\n[❌] 4481 Rock Revolution (CIB) [DS] $8K\n[✅] 4482 My Amusement Park & Digging for Dinosaurs (CIB) [DS] $8K\n[❌] 4483 Playmobil Pirates (CIB) [DS] $8K\n[✅] 4484 Ping Pals (CIB) [DS] $8K\n[✅] 4485 Brain Age 2 (MM) [DS] $5K\n[✅] 4486 Backyard Football 09 (MM) [DS] $5K\n[✅] 4487 MLB Power Pros 2008 (CIB) [DS] $5K\n[✅] 4488 Lovely Lisa and Friends (CIB) [DS] $5K\n[✅] 4489 Open Season (L) [DS] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
+        "description": "\n[✅] 4480 Fab 5 Soccer (CIB) [DS] $8K\n[❌] 4481 Rock Revolution (CIB) [DS] $8K\n[✅] 4482 My Amusement Park & Digging for Dinosaurs (CIB) [DS] $8K\n[❌] 4483 Playmobil Pirates (CIB) [DS] $8K\n[✅] 4484 Ping Pals (CIB) [DS] $8K\n[❌] 4485 Brain Age 2 (MM) [DS] $5K\n[✅] 4486 Backyard Football 09 (MM) [DS] $5K\n[✅] 4487 MLB Power Pros 2008 (CIB) [DS] $5K\n[✅] 4488 Lovely Lisa and Friends (CIB) [DS] $5K\n[✅] 4489 Open Season (L) [DS] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
         "link": "https://www.instagram.com/p/DcVE2UrFfA1/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-08-22",
@@ -766,7 +766,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18111290540085034",
         "image": "img/IG_18111290540085034.jpeg",
         "title": "Portátiles Sueltos | 21/Ago/26",
-        "description": "\n[✅] 4431 Zebco Fishing [GBC] $7K\n[❌] 4432 Disney's Dinosaur [GBC] $8K\n[❌] 4433 NBA Jam 99 [GBC] $8K\n[❌] 4434 007 World Is Not Enough [GBC] $12K\n\n[✅] 4435 Midway's Greatest Arcade Hits [GBA] $5K\n[✅] 4438 Super Monkey Ball Jr [GBA] $10K\n[✅] 4439 SpongeBob's Atlantis SquarePantis [GBA] $10K\n\n[❌] 4440 Big Brain Academy [DS] $4K\n[❌] 4441 Lego Battles [DS] $4K\n[✅] 4442 Crash Boom Bang [DS] $8K\n\n[✅] 4443 NFS Most Wanted [PSVita] $5K\n[✅] 4444 Jeopardy [GameGear] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGBC: GameBoy Color\nGBA: GameBoy Advance\nDS: Nintendo DS",
+        "description": "\n[✅] 4431 Zebco Fishing [GBC] $7K\n[❌] 4432 Disney's Dinosaur [GBC] $8K\n[❌] 4433 NBA Jam 99 [GBC] $8K\n[❌] 4434 007 World Is Not Enough [GBC] $12K\n\n[✅] 4435 Midway's Greatest Arcade Hits [GBA] $5K\n[✅] 4438 Super Monkey Ball Jr [GBA] $10K\n[❌] 4439 SpongeBob's Atlantis SquarePantis [GBA] $10K\n\n[❌] 4440 Big Brain Academy [DS] $4K\n[❌] 4441 Lego Battles [DS] $4K\n[✅] 4442 Crash Boom Bang [DS] $8K\n\n[✅] 4443 NFS Most Wanted [PSVita] $5K\n[✅] 4444 Jeopardy [GameGear] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nGBC: GameBoy Color\nGBA: GameBoy Advance\nDS: Nintendo DS",
         "link": "https://www.instagram.com/p/DcUurX-FZQy/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-08-22",
@@ -935,7 +935,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18112342928064657",
         "image": "img/IG_18112342928064657.jpeg",
-        "title": "[✅] 4393 Shaq Fu [Genesis] $10K",
+        "title": "[❌] 4393 Shaq Fu [Genesis] $10K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
         "link": "https://www.instagram.com/p/DbuFe1dFYL7/",
         "media_type": "CAROUSEL_ALBUM",
@@ -1226,7 +1226,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_17920755663166115",
         "image": "img/IG_17920755663166115.jpeg",
         "title": "DC3 | 19/Jun/26",
-        "description": "\n[✅] 4325 Dance Central 3 (MM-PAL) [X360] $8K\n[✅] 4326 Dance Central 3 (MM) [X360] $8K\n[❌] 4327 Dance Central 3 (MM) [X360] $7K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nMM: Sin Manual\nPAL: Europeo",
+        "description": "\n[❌] 4325 Dance Central 3 (MM-PAL) [X360] $8K\n[✅] 4326 Dance Central 3 (MM) [X360] $8K\n[❌] 4327 Dance Central 3 (MM) [X360] $7K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nMM: Sin Manual\nPAL: Europeo",
         "link": "https://www.instagram.com/p/DZyeqftFV01/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-06-20",
@@ -1506,7 +1506,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_17944502424196559",
         "image": "img/IG_17944502424196559.jpeg",
         "title": "Nintendo Wii | 29/May/26",
-        "description": "\n[❌] 4246 Mario Kart Wii (CIB+) [Wii] $18K\n[❌] 4247 WWE 13 (MM) [Wii] $15K\n[✅] 4248 Madagascar Escape 2 Africa (MM) [Wii] $8K\n[✅] 4249 FlingSmash (CIB-SF) [Wii] $6K\n[❌] 4250 Fifa Soccer 13 (CIB) [WiiU] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nCIB+: Caja, Juego, Manual, Inserto(s)\nMM: Sin Manual\nSF: Sun Fade / Daño Solar",
+        "description": "\n[❌] 4246 Mario Kart Wii (CIB+) [Wii] $18K\n[❌] 4247 WWE 13 (MM) [Wii] $15K\n[❌] 4248 Madagascar Escape 2 Africa (MM) [Wii] $8K\n[✅] 4249 FlingSmash (CIB-SF) [Wii] $6K\n[❌] 4250 Fifa Soccer 13 (CIB) [WiiU] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nCIB+: Caja, Juego, Manual, Inserto(s)\nMM: Sin Manual\nSF: Sun Fade / Daño Solar",
         "link": "https://www.instagram.com/p/DY8chrwlVfE/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-05-30",
@@ -1856,7 +1856,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18046375097729709",
         "image": "img/IG_18046375097729709.jpeg",
         "title": "Nintendo Wii | 20/Mar/26",
-        "description": "\n[❌] 0527 Zumba Fitness (CIB) [Wii] $6K\n[❌] 0528 PES 2008 (MM) [Wii] $7K\n[✅] 0536 Ultimate Duck Hunting (CIB) [Wii] $10K\n[❌] 0540 Marvel Ultimate Alliance (CIB) [Wii] $15K\n[❌] 0542 Star Wars Force Unleashed (CIB) [Wii] $15K\n[❌] 0544 The Last Airbender (CIB) [Wii] $15K\n[❌] 1003 Ben 10 Omniverse 2 (MM) [Wii] $10K\n[✅] 1004 Championship Boxing (CIB) [Wii] $10K\n[❌] 1005 Angry Birds (MM) [Wii] $12K\n\n[❌] 2339 Deca Sports 3 (MM) [Wii] $8K\n[✅] 2948 Hannah Montana The Movie (CIB) [Wii] $4K\n[❌] 2949 Monster 4x4: Stunt Racer (CIB) [Wii] $5K\n[❌] 2958 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[❌] 3026 Star Wars Force Unleashed 2 (CIB) [Wii] $15K\n\n[✅] 3323 Monster Trux Arenas (CIB) [Wii] $7K\n[❌] 3326 Deca Sports 2 (MM) [Wii] $8K\n[❌] 3327 FIFA Soccer 09 (CIB) [Wii] $8K\n[✅] 3328 Game Party 1 (CIB) [Wii] $8K\n[✅] 3329 Game Party 3 (CIB) [Wii] $8K\n[❌] 3331 My Sims (MM) [Wii] $8K\n[✅] 3332 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[✅] 3402 PES 2012 (MM) [Wii] $8K\n[❌] 3427 Guitar Hero World Tour (CIB) [Wii] $12K\n[❌] 3725 Harry Potter Order of the Phoenix (CIB) [Wii] $15K\n[❌] 3803 Ben 10 Protector Of Earth (CIB-PAL) [Wii] $10K\n[❌] 3804 Guitar Hero World Tour (CIB-PAL) [Wii] $12K\n[❌] 3805 Penny Racers Party Turbo-Q Speedway (CIB) [Wii] $8K\n[❌] 3806 Skylanders Superchargers Racing (MM) [Wii] $8K\n[❌] 3877 Harry Potter Deathly Hallows Part 1 (CIB) [Wii] $15K\n[❌] 3878 Mario Kart Wii (MM) [Wii] $15K\n[❌] 3879 WWE Smackdown vs Raw 2008 (CIB) [Wii] $15K\n[✅] 3880 WWE Smackdown vs Raw 2010 (MM) [Wii] $12K\n[❌] 3883 PES 2012 (MM-CR) [Wii] $6K\n[❌] 3913 Transformers The Game (MM) [Wii] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nPAL: Europeo\nCR: Carátula Rayada",
+        "description": "\n[❌] 0527 Zumba Fitness (CIB) [Wii] $6K\n[❌] 0528 PES 2008 (MM) [Wii] $7K\n[❌] 0536 Ultimate Duck Hunting (CIB) [Wii] $10K\n[❌] 0540 Marvel Ultimate Alliance (CIB) [Wii] $15K\n[❌] 0542 Star Wars Force Unleashed (CIB) [Wii] $15K\n[❌] 0544 The Last Airbender (CIB) [Wii] $15K\n[❌] 1003 Ben 10 Omniverse 2 (MM) [Wii] $10K\n[✅] 1004 Championship Boxing (CIB) [Wii] $10K\n[❌] 1005 Angry Birds (MM) [Wii] $12K\n\n[❌] 2339 Deca Sports 3 (MM) [Wii] $8K\n[✅] 2948 Hannah Montana The Movie (CIB) [Wii] $4K\n[❌] 2949 Monster 4x4: Stunt Racer (CIB) [Wii] $5K\n[❌] 2958 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[❌] 3026 Star Wars Force Unleashed 2 (CIB) [Wii] $15K\n\n[✅] 3323 Monster Trux Arenas (CIB) [Wii] $7K\n[❌] 3326 Deca Sports 2 (MM) [Wii] $8K\n[❌] 3327 FIFA Soccer 09 (CIB) [Wii] $8K\n[✅] 3328 Game Party 1 (CIB) [Wii] $8K\n[✅] 3329 Game Party 3 (CIB) [Wii] $8K\n[❌] 3331 My Sims (MM) [Wii] $8K\n[✅] 3332 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[✅] 3402 PES 2012 (MM) [Wii] $8K\n[❌] 3427 Guitar Hero World Tour (CIB) [Wii] $12K\n[❌] 3725 Harry Potter Order of the Phoenix (CIB) [Wii] $15K\n[❌] 3803 Ben 10 Protector Of Earth (CIB-PAL) [Wii] $10K\n[❌] 3804 Guitar Hero World Tour (CIB-PAL) [Wii] $12K\n[❌] 3805 Penny Racers Party Turbo-Q Speedway (CIB) [Wii] $8K\n[❌] 3806 Skylanders Superchargers Racing (MM) [Wii] $8K\n[❌] 3877 Harry Potter Deathly Hallows Part 1 (CIB) [Wii] $15K\n[❌] 3878 Mario Kart Wii (MM) [Wii] $15K\n[❌] 3879 WWE Smackdown vs Raw 2008 (CIB) [Wii] $15K\n[✅] 3880 WWE Smackdown vs Raw 2010 (MM) [Wii] $12K\n[❌] 3883 PES 2012 (MM-CR) [Wii] $6K\n[❌] 3913 Transformers The Game (MM) [Wii] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nPAL: Europeo\nCR: Carátula Rayada",
         "link": "https://www.instagram.com/p/DWIRXRslV--/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-03-21",
@@ -2050,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5827
+        "likes": 5826
     },
     {
         "id": "ig_auto_18320707375210014",
@@ -2406,7 +2406,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_17920609490994407",
         "image": "img/IG_17920609490994407.jpeg",
         "title": "SNES, N64 y NES | 17/Oct/24",
-        "description": "\n[✅] 1856\tJeopardy Deluxe Edition (CIB) [SNES CIB] $20K\n[❌] 1857\tNCAA Basketball (CIB) [SNES CIB] $20K\n[✅] 1858\tArcade's Greatest Hits (CIB) [SNES CIB] $35K\n[❌] 1859\tStar Trek Starfleet Academy (CIB) [SNES CIB] $60K\n[✅] 1860\tDrakkhen (CIB) [SNES CIB] $60K\n[✅] 1861\tTinstar (CIB) [SNES CIB] $60K\n[❌] 1862\tPorky Pig's Haunted Holiday (CIB) [SNES CIB] $70K\n[❌] 1863\tT2 The Arcade Game (CIB) [SNES CIB] $70K\n[❌] 1864\tDonkey Kong Country 1 (CIB) [SNES CIB] $100K\n[✅] 1865\tHook (CIB) [SNES CIB] $120K\n[❌] 1866\tTimon & Pumbaas Jungle Games (Caja) [SNES] $25K\n[✅] 1867\tAdventures Of Rocky And Bullwinkle And Friends (Caja) [SNES] $30K\n[✅] 1868\tKobe Bryant In NBA Courtside (CIB) [N64 CIB] $30K\n[✅] 1869\tBass Hunter 64 (CIB) [N64 CIB] $40K\n[❌] 1870\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1871\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1872\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1873\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1874\tBanjo-Kazooie (CIB) [N64 CIB] $120K\n[❌] 1875\tPlatoon (CIB) [NES CIB] $30K\n[✅] 1876\tRescue The Embassy Mission (CIB) [NES CIB] $30K\n[❌] 1877\tTetris 2 (CIB) [NES CIB] $35K\n[❌] 1878\tNigel Mansell's World Championship Racing (MM) [NES CIB] $70K\n[✅] 1879\tWheel of Fortune (CIB)\tGenesis CIB\t$8K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nCaja: Solo Caja, sin Juego, Manual o Insertos\nMM: Sin Manual\nWD: Daño de Agua / Water Damaged",
+        "description": "\n[✅] 1856\tJeopardy Deluxe Edition (CIB) [SNES CIB] $20K\n[❌] 1857\tNCAA Basketball (CIB) [SNES CIB] $20K\n[✅] 1858\tArcade's Greatest Hits (CIB) [SNES CIB] $35K\n[❌] 1859\tStar Trek Starfleet Academy (CIB) [SNES CIB] $60K\n[✅] 1860\tDrakkhen (CIB) [SNES CIB] $60K\n[✅] 1861\tTinstar (CIB) [SNES CIB] $60K\n[❌] 1862\tPorky Pig's Haunted Holiday (CIB) [SNES CIB] $70K\n[❌] 1863\tT2 The Arcade Game (CIB) [SNES CIB] $70K\n[❌] 1864\tDonkey Kong Country 1 (CIB) [SNES CIB] $100K\n[✅] 1865\tHook (CIB) [SNES CIB] $120K\n[❌] 1866\tTimon & Pumbaas Jungle Games (Caja) [SNES] $25K\n[✅] 1867\tAdventures Of Rocky And Bullwinkle And Friends (Caja) [SNES] $30K\n[✅] 1868\tKobe Bryant In NBA Courtside (CIB) [N64 CIB] $30K\n[✅] 1869\tBass Hunter 64 (CIB) [N64 CIB] $40K\n[❌] 1870\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1871\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1872\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1873\tStarfox 64 (CIB-S/Rumble) [N64 CIB] $80K\n[❌] 1874\tBanjo-Kazooie (CIB) [N64 CIB] $120K\n[❌] 1875\tPlatoon (CIB) [NES CIB] $30K\n[✅] 1876\tRescue The Embassy Mission (CIB) [NES CIB] $30K\n[❌] 1877\tTetris 2 (CIB) [NES CIB] $35K\n[❌] 1878\tNigel Mansell's World Championship Racing (MM) [NES CIB] $70K\n[❌] 1879\tWheel of Fortune (CIB)\tGenesis CIB\t$8K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nCaja: Solo Caja, sin Juego, Manual o Insertos\nMM: Sin Manual\nWD: Daño de Agua / Water Damaged",
         "link": "https://www.instagram.com/p/DBPqE7CuP4_/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2024-10-18",
