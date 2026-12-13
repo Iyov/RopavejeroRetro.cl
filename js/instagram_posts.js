@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-12 04:41:13
+// Última actualización: 2026-12-13 03:26:19
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -20,7 +20,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjPBCTGAEQ/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 27
+        "likes": 28
     },
     {
         "id": "ig_auto_18184098325435285",
@@ -210,7 +210,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_IXPGP26/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 32
+        "likes": 33
     },
     {
         "id": "ig_auto_18113209886262562",
@@ -220,7 +220,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_AEtmJ9y/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 12
+        "likes": 13
     },
     {
         "id": "ig_auto_18073351973510089",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 188
+        "likes": 198
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -1540,7 +1540,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DY8T_w8FQEn/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-05-30",
-        "likes": 31
+        "likes": 30
     },
     {
         "id": "ig_auto_18141687913516219",
@@ -1560,7 +1560,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DYWA21qlY1v/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-05-15",
-        "likes": 50
+        "likes": 49
     },
     {
         "id": "ig_auto_17990010884968060",
@@ -1850,7 +1850,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DWPCCCTAcNh/",
         "media_type": "IMAGE",
         "date": "2026-03-23",
-        "likes": 93
+        "likes": 92
     },
     {
         "id": "ig_auto_18046375097729709",
