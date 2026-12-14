@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-13 03:26:19
+// Última actualización: 2026-12-14 02:49:08
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -75,7 +75,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18113953802222289",
         "image": "img/IG_18113953802222289.jpeg",
-        "title": "[✅] 4561 Ghost Squad (Sealed) [Wii] $10K",
+        "title": "[❌️] 4561 Ghost Squad (Sealed) [Wii] $10K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
         "link": "https://www.instagram.com/p/DgjFn54GOfH/",
         "media_type": "CAROUSEL_ALBUM",
@@ -210,7 +210,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_IXPGP26/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 33
+        "likes": 34
     },
     {
         "id": "ig_auto_18113209886262562",
@@ -220,7 +220,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi_AEtmJ9y/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 13
+        "likes": 14
     },
     {
         "id": "ig_auto_18073351973510089",
@@ -230,7 +230,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-2kfmE4o/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 14
+        "likes": 15
     },
     {
         "id": "ig_auto_18121510637104496",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 198
+        "likes": 205
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -250,7 +250,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi9CI4GKw3/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 37
+        "likes": 41
     },
     {
         "id": "ig_auto_18360279292175003",
@@ -260,7 +260,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi810UmGvL/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 38
+        "likes": 39
     },
     {
         "id": "ig_auto_18107272343641382",
@@ -2050,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5824
+        "likes": 5822
     },
     {
         "id": "ig_auto_18320707375210014",
@@ -2060,7 +2060,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU8g8JjE5g/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 306
+        "likes": 305
     },
     {
         "id": "ig_auto_17895332295180674",
