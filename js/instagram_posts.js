@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-20 16:27:49
+// Última actualización: 2026-12-21 02:56:29
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -25,7 +25,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18184098325435285",
         "image": "img/IG_18184098325435285.jpeg",
-        "title": "[✅] 4566 Sonic Mega Collection Plus (CIB) [Xbox] $25K",
+        "title": "[❌] 4566 Sonic Mega Collection Plus (CIB) [Xbox] $25K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgjOfQ1GG3C/",
         "media_type": "CAROUSEL_ALBUM",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 247
+        "likes": 249
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -295,7 +295,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18016627076763772",
         "image": "img/IG_18016627076763772.jpeg",
-        "title": "[✅] 4536 2014 FIFA World Cup Brazil (BL-CIB) [PS3] $5K",
+        "title": "[❌] 4536 2014 FIFA World Cup Brazil (BL-CIB) [PS3] $5K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAlNy0Ff4A/",
         "media_type": "CAROUSEL_ALBUM",
@@ -315,7 +315,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18124462652587595",
         "image": "img/IG_18124462652587595.jpeg",
-        "title": "[✅] 4534 Resident Evil 5 Gold Edition (BL-CIB) [PS3] $10K",
+        "title": "[❌] 4534 Resident Evil 5 Gold Edition (BL-CIB) [PS3] $10K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAk-esleds/",
         "media_type": "CAROUSEL_ALBUM",
@@ -375,7 +375,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18032891288857332",
         "image": "img/IG_18032891288857332.jpeg",
-        "title": "[✅] 4528 Grand Theft Auto III (BL-CIB) [PS2] $20K",
+        "title": "[❌] 4528 Grand Theft Auto III (BL-CIB) [PS2] $20K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nCIB: Caja, Juego, Manual",
         "link": "https://www.instagram.com/p/DgAkJfzlXUk/",
         "media_type": "CAROUSEL_ALBUM",
@@ -385,7 +385,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18137529733765329",
         "image": "img/IG_18137529733765329.jpeg",
-        "title": "[✅] 4527 Super Mario Maker (MM) [3DS] $12K",
+        "title": "[❌] 4527 Super Mario Maker (MM) [3DS] $12K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nMM: Sin Manual\n3DS: Nintendo 3DS",
         "link": "https://www.instagram.com/p/DgAkCanlXqN/",
         "media_type": "CAROUSEL_ALBUM",
@@ -516,7 +516,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18000897516103922",
         "image": "img/IG_18000897516103922.jpeg",
         "title": "Portátiles Sueltos | 20/Nov/26",
-        "description": "[✅] 4506 Jeopardy! (L) [GameGear] $6K\n[✅] 4507 Ms. Pac-Man (L) [GameGear] $10K\n[✅] 4508 Aladdin (L) [GameGear] $12K\n[✅] 4509 Aladdin (L) [GameGear] $12K\n[✅] 4510 Lion King (L) [GameGear] $12K\n[✅] 4511 WWF Steel Cage Challenge (L) [GameGear] $12K\n[✅] 4512 Ecco The Tides of Time (L) [GameGear] $15K\n\n[✅] 4517 Herbie Fully Loaded (L) [GBA] $6K\n[✅] 4518 Mighty Beanz Pocket Puzzles (L) [GBA] $8K\n\n[✅] 4537 Mario Kart 7 (L) [3DS] $12K\n[✅] 4538 Lego Star Wars III The Clone Wars (L) [3DS] $7K\n[✅] 4539 Combat of Giants Dinosaurs 3D (L) [3DS] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nL: Loose: Suelto: Solo Juego\nGBA: GameBoy Advance\n3DS: Nintendo 3DS",
+        "description": "[✅] 4506 Jeopardy! (L) [GameGear] $6K\n[✅] 4507 Ms. Pac-Man (L) [GameGear] $10K\n[✅] 4508 Aladdin (L) [GameGear] $12K\n[✅] 4509 Aladdin (L) [GameGear] $12K\n[✅] 4510 Lion King (L) [GameGear] $12K\n[✅] 4511 WWF Steel Cage Challenge (L) [GameGear] $12K\n[✅] 4512 Ecco The Tides of Time (L) [GameGear] $15K\n\n[✅] 4517 Herbie Fully Loaded (L) [GBA] $6K\n[❌] 4518 Mighty Beanz Pocket Puzzles (L) [GBA] $8K\n\n[✅] 4537 Mario Kart 7 (L) [3DS] $12K\n[✅] 4538 Lego Star Wars III The Clone Wars (L) [3DS] $7K\n[✅] 4539 Combat of Giants Dinosaurs 3D (L) [3DS] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nL: Loose: Suelto: Solo Juego\nGBA: GameBoy Advance\n3DS: Nintendo 3DS",
         "link": "https://www.instagram.com/p/DgAfbkDlbVl/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-11-21",
@@ -666,7 +666,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18100600127219278",
         "image": "img/IG_18100600127219278.jpeg",
         "title": "PlayStation 4 | 21/Ago/26",
-        "description": "\n[✅] 4490 Mortal Kombat X (CIB) [PS4] $15K\n[❌️] 4491 Star Wars Battlefront II (MM) [PS4] $15K\n[✅] 4492 Injustice 2 (CIB) [PS4] $15K\n[❌️] 4493 GTA V (CIB-C/M) [PS4] $15K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nC/M: Con Mapa",
+        "description": "\n[✅] 4490 Mortal Kombat X (CIB) [PS4] $15K\n[❌️] 4491 Star Wars Battlefront II (MM) [PS4] $15K\n[❌] 4492 Injustice 2 (CIB) [PS4] $15K\n[❌️] 4493 GTA V (CIB-C/M) [PS4] $15K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nC/M: Con Mapa",
         "link": "https://www.instagram.com/p/DcVGeZElWIl/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-08-22",
@@ -796,7 +796,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18083290445259495",
         "image": "img/IG_18083290445259495.jpeg",
         "title": "PlayStation 3 | 06/Ago/26",
-        "description": "\n[❌] 4410 Call of Duty Black Ops (BL-CIB) [PS3] $8K\n[❌] 4411 Call of Duty Ghosts (BL-CIB) [PS3] $8K\n[✅] 4412 Assassin's Creed IV Black Flag (BL-CIB) [PS3] $8K\n[✅] 4413 Assassin's Creed IV Black Flag (BL-CIB) [PS3] $8K\n[✅] 4414 Uncharted 1 (GH-CIB) [PS3] $8K\n[✅] 4415 Dead Island Riptide (BL-MM) [PS3] $8K\n[✅] 4416 Just Dance 3 (GH-Sellado) [PS3] $8K\n[❌] 4417 Mortal Kombat Komplete Edition (GH-MM) [PS3] $10K\n[❌] 4418 God of War 3 (GH-CIB) [PS3] $12K\n[❌] 4419 Mercenaries 2 (BL-CIB) [PS3] $12K\n[✅] 4420 Metal Gear Solid 4 (GH-CIB) [PS3] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nGH: Greatest Hits\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
+        "description": "\n[❌] 4410 Call of Duty Black Ops (BL-CIB) [PS3] $8K\n[❌] 4411 Call of Duty Ghosts (BL-CIB) [PS3] $8K\n[❌] 4412 Assassin's Creed IV Black Flag (BL-CIB) [PS3] $8K\n[✅] 4413 Assassin's Creed IV Black Flag (BL-CIB) [PS3] $8K\n[✅] 4414 Uncharted 1 (GH-CIB) [PS3] $8K\n[✅] 4415 Dead Island Riptide (BL-MM) [PS3] $8K\n[✅] 4416 Just Dance 3 (GH-Sellado) [PS3] $8K\n[❌] 4417 Mortal Kombat Komplete Edition (GH-MM) [PS3] $10K\n[❌] 4418 God of War 3 (GH-CIB) [PS3] $12K\n[❌] 4419 Mercenaries 2 (BL-CIB) [PS3] $12K\n[✅] 4420 Metal Gear Solid 4 (GH-CIB) [PS3] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nGH: Greatest Hits\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
         "link": "https://www.instagram.com/p/DbuU9sflbRl/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-08-07",
@@ -955,7 +955,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18064010813751482",
         "image": "img/IG_18064010813751482.jpeg",
-        "title": "[✅] 4391 Happy Feet Two (CIB+) [Wii] $6K",
+        "title": "[❌] 4391 Happy Feet Two (CIB+) [Wii] $6K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB+: Caja, Juego, Manual, Inserto(s)",
         "link": "https://www.instagram.com/p/DbM6BFvletV/",
         "media_type": "CAROUSEL_ALBUM",
@@ -1105,7 +1105,7 @@ const INSTAGRAM_POSTS_DATA = [
     {
         "id": "ig_auto_18075489200696001",
         "image": "img/IG_18075489200696001.jpeg",
-        "title": "[✅] 4373 CrackDown (CIB-C/M) [X360] $15K",
+        "title": "[❌] 4373 CrackDown (CIB-C/M) [X360] $15K",
         "description": "\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nC/M: Con Mapa",
         "link": "https://www.instagram.com/p/DbMoU18lUpi/",
         "media_type": "CAROUSEL_ALBUM",
@@ -1636,7 +1636,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18106546817495495",
         "image": "img/IG_18106546817495495.jpeg",
         "title": "Sony PlayStation 3 | 30/Abr/26",
-        "description": "\n[❌] 4143\tDragon's Dogma (BL-CIB) [PS3] $12K\n[✅] 4144\tAssassin's Creed III (BL-CIB) [PS3] $8K\n[❌] 4145\tUncharted 1 (GH-CIB) [PS3] $7K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nGH: Greatest Hits\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
+        "description": "\n[❌] 4143\tDragon's Dogma (BL-CIB) [PS3] $12K\n[❌] 4144\tAssassin's Creed III (BL-CIB) [PS3] $8K\n[❌] 4145\tUncharted 1 (GH-CIB) [PS3] $7K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nBL: Black Label\nGH: Greatest Hits\nCIB: Caja, Juego, Manual\nMM: Sin Manual",
         "link": "https://www.instagram.com/p/DXxryEJlTpF/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-05-01",
@@ -1856,7 +1856,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18046375097729709",
         "image": "img/IG_18046375097729709.jpeg",
         "title": "Nintendo Wii | 20/Mar/26",
-        "description": "\n[❌] 0527 Zumba Fitness (CIB) [Wii] $6K\n[❌] 0528 PES 2008 (MM) [Wii] $7K\n[❌] 0536 Ultimate Duck Hunting (CIB) [Wii] $10K\n[❌] 0540 Marvel Ultimate Alliance (CIB) [Wii] $15K\n[❌] 0542 Star Wars Force Unleashed (CIB) [Wii] $15K\n[❌] 0544 The Last Airbender (CIB) [Wii] $15K\n[❌] 1003 Ben 10 Omniverse 2 (MM) [Wii] $10K\n[✅] 1004 Championship Boxing (CIB) [Wii] $10K\n[❌] 1005 Angry Birds (MM) [Wii] $12K\n\n[❌] 2339 Deca Sports 3 (MM) [Wii] $8K\n[✅] 2948 Hannah Montana The Movie (CIB) [Wii] $4K\n[❌] 2949 Monster 4x4: Stunt Racer (CIB) [Wii] $5K\n[❌] 2958 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[❌] 3026 Star Wars Force Unleashed 2 (CIB) [Wii] $15K\n\n[✅] 3323 Monster Trux Arenas (CIB) [Wii] $7K\n[❌] 3326 Deca Sports 2 (MM) [Wii] $8K\n[❌] 3327 FIFA Soccer 09 (CIB) [Wii] $8K\n[✅] 3328 Game Party 1 (CIB) [Wii] $8K\n[✅] 3329 Game Party 3 (CIB) [Wii] $8K\n[❌] 3331 My Sims (MM) [Wii] $8K\n[✅] 3332 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[✅] 3402 PES 2012 (MM) [Wii] $8K\n[❌] 3427 Guitar Hero World Tour (CIB) [Wii] $12K\n[❌] 3725 Harry Potter Order of the Phoenix (CIB) [Wii] $15K\n[❌] 3803 Ben 10 Protector Of Earth (CIB-PAL) [Wii] $10K\n[❌] 3804 Guitar Hero World Tour (CIB-PAL) [Wii] $12K\n[❌] 3805 Penny Racers Party Turbo-Q Speedway (CIB) [Wii] $8K\n[❌] 3806 Skylanders Superchargers Racing (MM) [Wii] $8K\n[❌] 3877 Harry Potter Deathly Hallows Part 1 (CIB) [Wii] $15K\n[❌] 3878 Mario Kart Wii (MM) [Wii] $15K\n[❌] 3879 WWE Smackdown vs Raw 2008 (CIB) [Wii] $15K\n[✅] 3880 WWE Smackdown vs Raw 2010 (MM) [Wii] $12K\n[❌] 3883 PES 2012 (MM-CR) [Wii] $6K\n[❌] 3913 Transformers The Game (MM) [Wii] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nPAL: Europeo\nCR: Carátula Rayada",
+        "description": "\n[❌] 0527 Zumba Fitness (CIB) [Wii] $6K\n[❌] 0528 PES 2008 (MM) [Wii] $7K\n[❌] 0536 Ultimate Duck Hunting (CIB) [Wii] $10K\n[❌] 0540 Marvel Ultimate Alliance (CIB) [Wii] $15K\n[❌] 0542 Star Wars Force Unleashed (CIB) [Wii] $15K\n[❌] 0544 The Last Airbender (CIB) [Wii] $15K\n[❌] 1003 Ben 10 Omniverse 2 (MM) [Wii] $10K\n[✅] 1004 Championship Boxing (CIB) [Wii] $10K\n[❌] 1005 Angry Birds (MM) [Wii] $12K\n\n[❌] 2339 Deca Sports 3 (MM) [Wii] $8K\n[✅] 2948 Hannah Montana The Movie (CIB) [Wii] $4K\n[❌] 2949 Monster 4x4: Stunt Racer (CIB) [Wii] $5K\n[❌] 2958 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[❌] 3026 Star Wars Force Unleashed 2 (CIB) [Wii] $15K\n\n[❌] 3323 Monster Trux Arenas (CIB) [Wii] $7K\n[❌] 3326 Deca Sports 2 (MM) [Wii] $8K\n[❌] 3327 FIFA Soccer 09 (CIB) [Wii] $8K\n[✅] 3328 Game Party 1 (CIB) [Wii] $8K\n[✅] 3329 Game Party 3 (CIB) [Wii] $8K\n[❌] 3331 My Sims (MM) [Wii] $8K\n[✅] 3332 Bakugan Battle Brawlers (CIB) [Wii] $10K\n[✅] 3402 PES 2012 (MM) [Wii] $8K\n[❌] 3427 Guitar Hero World Tour (CIB) [Wii] $12K\n[❌] 3725 Harry Potter Order of the Phoenix (CIB) [Wii] $15K\n[❌] 3803 Ben 10 Protector Of Earth (CIB-PAL) [Wii] $10K\n[❌] 3804 Guitar Hero World Tour (CIB-PAL) [Wii] $12K\n[❌] 3805 Penny Racers Party Turbo-Q Speedway (CIB) [Wii] $8K\n[❌] 3806 Skylanders Superchargers Racing (MM) [Wii] $8K\n[❌] 3877 Harry Potter Deathly Hallows Part 1 (CIB) [Wii] $15K\n[❌] 3878 Mario Kart Wii (MM) [Wii] $15K\n[❌] 3879 WWE Smackdown vs Raw 2008 (CIB) [Wii] $15K\n[✅] 3880 WWE Smackdown vs Raw 2010 (MM) [Wii] $12K\n[❌] 3883 PES 2012 (MM-CR) [Wii] $6K\n[❌] 3913 Transformers The Game (MM) [Wii] $12K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE\n\nSiglas:\nCIB: Caja, Juego, Manual\nMM: Sin Manual\nPAL: Europeo\nCR: Carátula Rayada",
         "link": "https://www.instagram.com/p/DWIRXRslV--/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-03-21",
@@ -2050,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5815
+        "likes": 5816
     },
     {
         "id": "ig_auto_18320707375210014",
@@ -2070,7 +2070,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU5m7jjPLu/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 1369
+        "likes": 1368
     },
     {
         "id": "ig_auto_18047443322257213",
@@ -2286,7 +2286,7 @@ const INSTAGRAM_POSTS_DATA = [
         "id": "ig_auto_18075610312661070",
         "image": "img/IG_18075610312661070.jpeg",
         "title": "PlayStation 2 [5] | 21/Ene/25",
-        "description": "\n[✅] 848\tRed Faction (GH-CIB) [PS2] $10K\n[❌️] 849\tSmash Cars (BL-CIB) [PS2] $10K\n[❌] 855\tMidnight Club Street Racing (BL-CIB) [PS2] $12K\n[✅] 872\tThe Shield (BL-CIB) [PS2] $15K\n[✅] 877\tTMNT (GH-CIB) [PS2] $20K\n[❌] 878\tTwisted Metal Black (BL-CIB) [PS2] $20K\n[❌] 893\tCAPCOM Classics Collection Volume 2 (BL-Sealed) [PS2] $35K\n[✅] 1162\tFrogger (BL-CIB) [PS2] $10K\n[❌️] 1173\tMark Of Kri (BL-CIB) [PS2] $12K\n[❌️] 1174\tSecret Agent Clank (BL-MM) [PS2] $10K\n[❌] 1332\tJak X Combat Racing (BL-MM) [PS2] $10K\n[❌] 1428\tDevil May Cry 2 (BL-CIB-2D) [PS2] $20K\n[❌] 1477\tNBA Live 2005 (BL-CIB) [PS2] $5K\n[❌] 1479\tNamco Museum (BL-MM) [PS2] $5K\n[❌] 1485\tMidway Arcade Treasures (BL-CIB) [PS2] $10K\n[❌] 1486\tState of Emergency (BL-CIB) [PS2] $10K\n[❌] 1502\tStar Wars Clone Wars (BL-CIB) [PS2] $15K\n[❌] 1511\tTwisted Metal Black (BL-MM) [PS2] $15K\n[❌] 1530\tSpiderman Web Of Shadows (BL-CIB) [PS2] $25K\n[❌] 1683\tLord of the Rings Two Towers (BL-CIB-C/R) [PS2] $10K\n[❌] 1831\tTwisted Metal Black (GH-MM) [PS2] $15K\n[❌] 1834\tNaturo Uzumaki Chronicles (BL-MM-WD) [PS2] $10K\n[✅] 1836\tNascar 06 (BL-CIB) [PS2] $8K\n[✅] 1837\tGreg Hastings Tournament Paintball Maxed (BL-CIB) [PS2] $6K\n[✅] 1838\tPinball (BL-MM) [PS2] $4K\n[✅] 1906\tSOCOM US Navy Seals (GH-CIB) [PS2] $8K\n[✅] 2003\tSyphon Filter Dark Mirror (BL-Sealed) [PS2] $20K\n[❌️] 2004\tGran Turismo 4 (GH-Sealed) [PS2] $25K\n[✅] 2005\tSly 2 Band Of Thieves (GH-Sealed) [PS2] $25K\n[❌️] 2006\tRatchet & Clank (GH-Sealed) [PS2] $25K\n[❌] 2116\tTaito Legends 2 (BL-CIB) [PS2] $18K\n[✅] 2117\tRogue Ops (BL-MM) [PS2] $12K\n[✅] 2118\tATV Offroad Fury 4 (GH-MM) [PS2] $10K\n[❌] 2119\tUnlimited Saga (BL-CIB-Jap) [PS2] $7K\n[❌] 2120\tDynasty Warriors 4 Empires (BL-CIB-Jap) [PS2] $5K\n[❌] 2121\tDynasty Warriors 3 (BL-CIB-Jap) [PS2] $5K\n[❌] 2122\tSangokushi VIII (BL-MM-Jap) [PS2] $4K\n[✅] 2124\tBaseball 3 (BL-CIB-Jap) [PS2] $3K\n[❌] 2125\tSengoku Musou 1 (BL-CIB-Jap) [PS2] $5K\n[❌] 2126\tShin Sangoku Musou 2 (BL-CIB-Jap) [PS2] $5K\n[✅] 2127\tSoccer Life (BL-CIB-Jap) [PS2] $5K\n[❌] 2229\tBurnout 3 Takedown (GH-MM) [PS2] $13K\n[❌️] 2306\tNBA Live 2003 (BL-MM) [PS2] $3K\n[✅] 2307\tThrillville (BL-MM) [PS2] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
+        "description": "\n[✅] 848\tRed Faction (GH-CIB) [PS2] $10K\n[❌️] 849\tSmash Cars (BL-CIB) [PS2] $10K\n[❌] 855\tMidnight Club Street Racing (BL-CIB) [PS2] $12K\n[✅] 872\tThe Shield (BL-CIB) [PS2] $15K\n[✅] 877\tTMNT (GH-CIB) [PS2] $20K\n[❌] 878\tTwisted Metal Black (BL-CIB) [PS2] $20K\n[❌] 893\tCAPCOM Classics Collection Volume 2 (BL-Sealed) [PS2] $35K\n[✅] 1162\tFrogger (BL-CIB) [PS2] $10K\n[❌️] 1173\tMark Of Kri (BL-CIB) [PS2] $12K\n[❌️] 1174\tSecret Agent Clank (BL-MM) [PS2] $10K\n[❌] 1332\tJak X Combat Racing (BL-MM) [PS2] $10K\n[❌] 1428\tDevil May Cry 2 (BL-CIB-2D) [PS2] $20K\n[❌] 1477\tNBA Live 2005 (BL-CIB) [PS2] $5K\n[❌] 1479\tNamco Museum (BL-MM) [PS2] $5K\n[❌] 1485\tMidway Arcade Treasures (BL-CIB) [PS2] $10K\n[❌] 1486\tState of Emergency (BL-CIB) [PS2] $10K\n[❌] 1502\tStar Wars Clone Wars (BL-CIB) [PS2] $15K\n[❌] 1511\tTwisted Metal Black (BL-MM) [PS2] $15K\n[❌] 1530\tSpiderman Web Of Shadows (BL-CIB) [PS2] $25K\n[❌] 1683\tLord of the Rings Two Towers (BL-CIB-C/R) [PS2] $10K\n[❌] 1831\tTwisted Metal Black (GH-MM) [PS2] $15K\n[❌] 1834\tNaturo Uzumaki Chronicles (BL-MM-WD) [PS2] $10K\n[✅] 1836\tNascar 06 (BL-CIB) [PS2] $8K\n[✅] 1837\tGreg Hastings Tournament Paintball Maxed (BL-CIB) [PS2] $6K\n[✅] 1838\tPinball (BL-MM) [PS2] $4K\n[❌] 1906\tSOCOM US Navy Seals (GH-CIB) [PS2] $8K\n[✅] 2003\tSyphon Filter Dark Mirror (BL-Sealed) [PS2] $20K\n[❌️] 2004\tGran Turismo 4 (GH-Sealed) [PS2] $25K\n[✅] 2005\tSly 2 Band Of Thieves (GH-Sealed) [PS2] $25K\n[❌️] 2006\tRatchet & Clank (GH-Sealed) [PS2] $25K\n[❌] 2116\tTaito Legends 2 (BL-CIB) [PS2] $18K\n[✅] 2117\tRogue Ops (BL-MM) [PS2] $12K\n[✅] 2118\tATV Offroad Fury 4 (GH-MM) [PS2] $10K\n[❌] 2119\tUnlimited Saga (BL-CIB-Jap) [PS2] $7K\n[❌] 2120\tDynasty Warriors 4 Empires (BL-CIB-Jap) [PS2] $5K\n[❌] 2121\tDynasty Warriors 3 (BL-CIB-Jap) [PS2] $5K\n[❌] 2122\tSangokushi VIII (BL-MM-Jap) [PS2] $4K\n[✅] 2124\tBaseball 3 (BL-CIB-Jap) [PS2] $3K\n[❌] 2125\tSengoku Musou 1 (BL-CIB-Jap) [PS2] $5K\n[❌] 2126\tShin Sangoku Musou 2 (BL-CIB-Jap) [PS2] $5K\n[✅] 2127\tSoccer Life (BL-CIB-Jap) [PS2] $5K\n[❌] 2229\tBurnout 3 Takedown (GH-MM) [PS2] $13K\n[❌️] 2306\tNBA Live 2003 (BL-MM) [PS2] $3K\n[✅] 2307\tThrillville (BL-MM) [PS2] $5K\n\n[❌]: VENDIDO\n[R]: RESERVADO\n[✅]: DISPONIBLE",
         "link": "https://www.instagram.com/p/DFG3CPrudxM/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-01-22",
