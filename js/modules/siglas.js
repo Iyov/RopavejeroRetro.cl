@@ -4,7 +4,7 @@
 // Cargar siglas desde JSON
 async function loadSiglas() {
     try {
-        const response = await fetch('js/siglas.json?v=2026-12-20_2');
+        const response = await fetch('js/siglas.json?v=2026-12-21_1');
         if (!response.ok) {
             throw new Error('Error loading siglas');
         }
