@@ -38,7 +38,7 @@ Escribir en dos planillas y en Instagram cambia datos reales de la tienda. Antes
 ## Pasos
 
 1. **Leer las fotos.** Reducirlas con `python -E -P .claude/skills/venta-feria/scripts/reducir_fotos.py "<carpeta>" "<scratchpad>/fotos"` y leer cada una: ID (número escrito a mano en la etiqueta, a veces con `CIB`, `MM`, `BL-CIB`), precio y producto. Si un número es dudoso, recortarlo de la foto original con `scripts/recortar.py`. En la primera feria un `995` parecía `495`: el 9 se escribe parecido al 4.
-2. **Cruzar con las hojas.** Exportar Ventas y Disponibles (ver referencia) y, para cada ID, comprobar que el producto y el precio calcen con la foto y que no esté ya vendido (I vacío en Ventas). La misma venta puede aparecer en las fotos de los dos vendedores, por ejemplo con 33 segundos de diferencia: es **una** venta.
+2. **Cruzar con las hojas.** Exportar Ventas y Disponibles (ver referencia) y, para cada ID, comprobar que el producto y el precio calcen con la foto y que no esté ya vendido (I vacío en Ventas). La misma venta puede aparecer en las fotos de los dos vendedores, por ejemplo con 33 segundos de diferencia: es **una** venta. Si el ID ya figura vendido en otra feria, la etiqueta es de una copia nueva: a veces Ivette le pone el ID de un producto igual solo para tener el precio (acordado el 2026-12-21, Crysis 2 4364). Esa venta va como fila `XXXX` (paso 6), sin tocar la venta anterior ni Disponibles ni Instagram, y se avisa en la tabla del paso 4.
 3. **Productos sin ID.** Buscarlos por nombre entre los no vendidos de las dos hojas:
    - Un solo candidato que calza: proponerlo.
    - Varios candidatos iguales (ej. dos Call of Duty Ghosts BL-CIB a $8): preguntar cuál.
