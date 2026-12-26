@@ -1,5 +1,5 @@
 // ========== DATOS DE POSTS DE INSTAGRAM AUTOMATIZADOS ==========
-// Última actualización: 2026-12-26 03:40:40
+// Última actualización: 2026-12-26 17:03:18
 
 const INSTAGRAM_POSTS_DATA = [
     {
@@ -130,7 +130,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DgjCfyzmHPP/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 13
+        "likes": 14
     },
     {
         "id": "ig_auto_18015019913775964",
@@ -240,7 +240,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/Dgi-Ru5mOas/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2026-12-05",
-        "likes": 288
+        "likes": 292
     },
     {
         "id": "ig_auto_18428827390154821",
@@ -2050,7 +2050,7 @@ const INSTAGRAM_POSTS_DATA = [
         "link": "https://www.instagram.com/p/DPU_RqCjJYG/",
         "media_type": "CAROUSEL_ALBUM",
         "date": "2025-10-03",
-        "likes": 5812
+        "likes": 5808
     },
     {
         "id": "ig_auto_18320707375210014",
